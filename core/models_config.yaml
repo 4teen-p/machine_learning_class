@@ -1,0 +1,51 @@
+models:
+  CNN4:
+    class: CNN4
+    kwargs:
+      num_classes: 120
+      in_channels: 4
+    feature_modes:
+      - conv
+      - fc1
+      - combined
+
+  VGG16Model:
+    class: VGG16Model
+    kwargs:
+      num_classes: 120
+      pretrained: true
+      feature_extract: false
+    feature_modes:
+      - conv
+      - fc1
+      - fc2
+      - combined
+
+  ResNet50Model:
+    class: ResNet50Model
+    kwargs:
+      num_classes: 120
+      pretrained: true
+      feature_extract: false
+    feature_modes:
+      - conv
+      - avgpool
+      - fc1
+      - combined
+
+  EfficientNetB0Model:
+    class: EfficientNetB0Model
+    kwargs:
+      num_classes: 120
+      pretrained: true
+      feature_extract: false
+    feature_modes:
+      - conv
+      - fc1
+      - combined
+
+training:
+  lr: 0.1
+  patience: 5
+  scheduler_patience: 2
+  epochs: 10
