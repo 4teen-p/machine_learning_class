@@ -1,9 +1,5 @@
 ## Reproduction of: _Fruit classification using deep feature maps in the presence of deceptive similar classes_
 
-- yoel polanco
-- yoel@usf.edu
-- U54474683
-
 ---
 
 ### Project Overview
